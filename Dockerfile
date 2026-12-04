@@ -17,6 +17,7 @@ ENV PYTHONUNBUFFERED=1
 
 RUN addgroup --system app && adduser --system --ingroup app app
 
+
 WORKDIR /app
 COPY --from=builder /opt/venv /opt/venv
 COPY app ./app

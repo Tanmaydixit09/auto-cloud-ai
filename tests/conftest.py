@@ -1,8 +1,6 @@
 import pytest
 
 from app import create_app, db
-
-
 @pytest.fixture()
 def app(tmp_path):
     application = create_app({

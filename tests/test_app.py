@@ -1,7 +1,6 @@
 from app import db
 from app.models import User
 
-
 def register(client):
     return client.post("/register", data={
         "username": "tester",
